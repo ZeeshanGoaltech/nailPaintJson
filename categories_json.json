@@ -268,5 +268,32 @@
         "containerBorderColor": "#A5B4FC",
         "circleColor": "#C7D2FE",
         "iconColor": "#4338CA"
+    },
+    {
+        "id": "chrome",
+        "name": "Chrome",
+        "name_ar": "كروم",
+        "name_de": "Chrom",
+        "name_es": "Cromo",
+        "name_fr": "Chrome",
+        "name_hi": "क्रोम",
+        "name_id": "Chrome",
+        "name_it": "Cromo",
+        "name_ja": "クローム",
+        "name_ko": "크롬",
+        "name_nl": "Chroom",
+        "name_pl": "Chrom",
+        "name_pt": "Cromo",
+        "name_ru": "Хром",
+        "name_th": "โครม",
+        "name_tr": "Krom",
+        "name_vi": "Chrome",
+        "name_zh": "铬色",
+        "name_ur": "کروم",
+        "iconPath": "categories_json_icon/img11.png",
+        "containerColor": "#E2E8F080",
+        "containerBorderColor": "#CBD5E1",
+        "circleColor": "#E2E8F0",
+        "iconColor": "#475569"
     }
 ]
