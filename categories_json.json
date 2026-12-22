@@ -295,5 +295,32 @@
         "containerBorderColor": "#CBD5E1",
         "circleColor": "#E2E8F0",
         "iconColor": "#475569"
+    },
+    {
+        "id": "matte",
+        "name": "Matte",
+        "name_ar": "مطفي",
+        "name_de": "Matt",
+        "name_es": "Mate",
+        "name_fr": "Mat",
+        "name_hi": "मैट",
+        "name_id": "Matte",
+        "name_it": "Opaco",
+        "name_ja": "マット",
+        "name_ko": "매트",
+        "name_nl": "Mat",
+        "name_pl": "Matowy",
+        "name_pt": "Fosco",
+        "name_ru": "Матовый",
+        "name_th": "แมตต์",
+        "name_tr": "Mat",
+        "name_vi": "Matte",
+        "name_zh": "哑光",
+        "name_ur": "میٹ",
+        "iconPath": "categories_json_icon/img12.png",
+        "containerColor": "#FCE7F380",
+        "containerBorderColor": "#F9A8D4",
+        "circleColor": "#FBCFE8",
+        "iconColor": "#9D174D"
     }
 ]
