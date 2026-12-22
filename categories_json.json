@@ -457,5 +457,32 @@
         "containerBorderColor": "#86EFAC",
         "circleColor": "#BBF7D0",
         "iconColor": "#15803D"
+    },
+    {
+        "id": "pastel",
+        "name": "Pastel",
+        "name_ar": "باستيل",
+        "name_de": "Pastell",
+        "name_es": "Pastel",
+        "name_fr": "Pastel",
+        "name_hi": "पेस्टल",
+        "name_id": "Pastel",
+        "name_it": "Pastel",
+        "name_ja": "パステル",
+        "name_ko": "파스텔",
+        "name_nl": "Pastel",
+        "name_pl": "Pastel",
+        "name_pt": "Pastel",
+        "name_ru": "Пастель",
+        "name_th": "Pastel",
+        "name_tr": "Pastel",
+        "name_vi": "Pastel",
+        "name_zh": "粉彩",
+        "name_ur": "پیسٹل",
+        "iconPath": "categories_json_icon/img18.png",
+        "containerColor": "#FCE7F380",
+        "containerBorderColor": "#FBCFE8",
+        "circleColor": "#FBCFE8",
+        "iconColor": "#DB2777"
     }
 ]
