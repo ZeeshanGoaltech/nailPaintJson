@@ -511,5 +511,32 @@
         "containerBorderColor": "#FDE68A",
         "circleColor": "#FDE68A",
         "iconColor": "#B45309"
+    },
+    {
+        "id": "3d_art",
+        "name": "3D Art",
+        "name_ar": "فن ثلاثي الأبعاد",
+        "name_de": "3D-Kunst",
+        "name_es": "Arte 3D",
+        "name_fr": "Art 3D",
+        "name_hi": "3डी आर्ट",
+        "name_id": "3D Art",
+        "name_it": "3D Art",
+        "name_ja": "3Dアート",
+        "name_ko": "3D 아트",
+        "name_nl": "3D Art",
+        "name_pl": "3D Art",
+        "name_pt": "3D Art",
+        "name_ru": "3D-арт",
+        "name_th": "3D Art",
+        "name_tr": "3D Sanat",
+        "name_vi": "3D Art",
+        "name_zh": "3D艺术",
+        "name_ur": "تھری ڈی آرٹ",
+        "iconPath": "categories_json_icon/img20.png",
+        "containerColor": "#FCE7F380",
+        "containerBorderColor": "#FBCFE8",
+        "circleColor": "#FBCFE8",
+        "iconColor": "#BE185D"
     }
 ]
