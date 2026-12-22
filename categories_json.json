@@ -322,5 +322,32 @@
         "containerBorderColor": "#F9A8D4",
         "circleColor": "#FBCFE8",
         "iconColor": "#9D174D"
+    },
+    {
+        "id": "marble",
+        "name": "Marble",
+        "name_ar": "رخام",
+        "name_de": "Marmor",
+        "name_es": "Mármol",
+        "name_fr": "Marbre",
+        "name_hi": "मार्बल",
+        "name_id": "Marmer",
+        "name_it": "Marmo",
+        "name_ja": "マーブル",
+        "name_ko": "마블",
+        "name_nl": "Marmer",
+        "name_pl": "Marmur",
+        "name_pt": "Mármore",
+        "name_ru": "Мрамор",
+        "name_th": "หินอ่อน",
+        "name_tr": "Mermer",
+        "name_vi": "Marble",
+        "name_zh": "大理石",
+        "name_ur": "ماربل",
+        "iconPath": "categories_json_icon/img13.png",
+        "containerColor": "#F1F5F980",
+        "containerBorderColor": "#CBD5E1",
+        "circleColor": "#E2E8F0",
+        "iconColor": "#334155"
     }
 ]
