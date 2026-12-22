@@ -430,5 +430,32 @@
         "containerBorderColor": "#F9A8D4",
         "circleColor": "#FBCFE8",
         "iconColor": "#BE185D"
+    },
+    {
+        "id": "neon",
+        "name": "Neon",
+        "name_ar": "نيون",
+        "name_de": "Neon",
+        "name_es": "Neón",
+        "name_fr": "Néon",
+        "name_hi": "नियॉन",
+        "name_id": "Neon",
+        "name_it": "Neon",
+        "name_ja": "ネオン",
+        "name_ko": "네온",
+        "name_nl": "Neon",
+        "name_pl": "Neon",
+        "name_pt": "Neon",
+        "name_ru": "Неон",
+        "name_th": "Neon",
+        "name_tr": "Neon",
+        "name_vi": "Neon",
+        "name_zh": "霓虹",
+        "name_ur": "نیون",
+        "iconPath": "categories_json_icon/img17.png",
+        "containerColor": "#DCFCE780",
+        "containerBorderColor": "#86EFAC",
+        "circleColor": "#BBF7D0",
+        "iconColor": "#15803D"
     }
 ]
