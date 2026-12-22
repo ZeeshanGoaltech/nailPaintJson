@@ -403,5 +403,32 @@
         "containerBorderColor": "#FECACA",
         "circleColor": "#FECACA",
         "iconColor": "#B91C1C"
+    },
+    {
+        "id": "valentine",
+        "name": "Valentine",
+        "name_ar": "عيد الحب",
+        "name_de": "Valentinstag",
+        "name_es": "San Valentín",
+        "name_fr": "Saint-Valentin",
+        "name_hi": "वैलेंटाइन",
+        "name_id": "Valentine",
+        "name_it": "Valentine",
+        "name_ja": "バレンタイン",
+        "name_ko": "발렌타인",
+        "name_nl": "Valentine",
+        "name_pl": "Valentine",
+        "name_pt": "Valentine",
+        "name_ru": "Валентин",
+        "name_th": "Valentine",
+        "name_tr": "Sevgililer",
+        "name_vi": "Valentine",
+        "name_zh": "情人节",
+        "name_ur": "ویلنٹائن",
+        "iconPath": "categories_json_icon/img16.png",
+        "containerColor": "#FCE7F380",
+        "containerBorderColor": "#F9A8D4",
+        "circleColor": "#FBCFE8",
+        "iconColor": "#BE185D"
     }
 ]
