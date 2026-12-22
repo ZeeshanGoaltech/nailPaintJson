@@ -349,5 +349,32 @@
         "containerBorderColor": "#CBD5E1",
         "circleColor": "#E2E8F0",
         "iconColor": "#334155"
+    },
+    {
+        "id": "cat_eye",
+        "name": "Cat Eye",
+        "name_ar": "عين القط",
+        "name_de": "Cat Eye",
+        "name_es": "Ojo de Gato",
+        "name_fr": "Cat Eye",
+        "name_hi": "कैट आई",
+        "name_id": "Cat Eye",
+        "name_it": "Cat Eye",
+        "name_ja": "キャッツアイ",
+        "name_ko": "캣아이",
+        "name_nl": "Cat Eye",
+        "name_pl": "Cat Eye",
+        "name_pt": "Cat Eye",
+        "name_ru": "Кошачий глаз",
+        "name_th": "แคทอาย",
+        "name_tr": "Cat Eye",
+        "name_vi": "Cat Eye",
+        "name_zh": "猫眼",
+        "name_ur": "کیٹ آئی",
+        "iconPath": "categories_json_icon/img14.png",
+        "containerColor": "#D1FAE580",
+        "containerBorderColor": "#6EE7B7",
+        "circleColor": "#A7F3D0",
+        "iconColor": "#047857"
     }
 ]
