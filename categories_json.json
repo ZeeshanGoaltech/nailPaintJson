@@ -376,5 +376,32 @@
         "containerBorderColor": "#6EE7B7",
         "circleColor": "#A7F3D0",
         "iconColor": "#047857"
+    },
+    {
+        "id": "christmas",
+        "name": "Christmas",
+        "name_ar": "عيد الميلاد",
+        "name_de": "Weihnachten",
+        "name_es": "Navidad",
+        "name_fr": "Noël",
+        "name_hi": "क्रिसमस",
+        "name_id": "Christmas",
+        "name_it": "Christmas",
+        "name_ja": "クリスマス",
+        "name_ko": "크리스마스",
+        "name_nl": "Christmas",
+        "name_pl": "Christmas",
+        "name_pt": "Christmas",
+        "name_ru": "Рождество",
+        "name_th": "Christmas",
+        "name_tr": "Noel",
+        "name_vi": "Christmas",
+        "name_zh": "圣诞",
+        "name_ur": "کرسمس",
+        "iconPath": "categories_json_icon/img15.png",
+        "containerColor": "#FEE2E280",
+        "containerBorderColor": "#FECACA",
+        "circleColor": "#FECACA",
+        "iconColor": "#B91C1C"
     }
 ]
