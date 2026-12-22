@@ -484,5 +484,32 @@
         "containerBorderColor": "#FBCFE8",
         "circleColor": "#FBCFE8",
         "iconColor": "#DB2777"
+    },
+    {
+        "id": "abstract",
+        "name": "Abstract",
+        "name_ar": "تجريدي",
+        "name_de": "Abstrakt",
+        "name_es": "Abstracto",
+        "name_fr": "Abstrait",
+        "name_hi": "एब्स्ट्रैक्ट",
+        "name_id": "Abstract",
+        "name_it": "Abstract",
+        "name_ja": "アブストラクト",
+        "name_ko": "추상",
+        "name_nl": "Abstract",
+        "name_pl": "Abstract",
+        "name_pt": "Abstract",
+        "name_ru": "Абстракция",
+        "name_th": "Abstract",
+        "name_tr": "Soyut",
+        "name_vi": "Abstract",
+        "name_zh": "抽象",
+        "name_ur": "ایبسٹریکٹ",
+        "iconPath": "categories_json_icon/img19.png",
+        "containerColor": "#FEF3C780",
+        "containerBorderColor": "#FDE68A",
+        "circleColor": "#FDE68A",
+        "iconColor": "#B45309"
     }
 ]
