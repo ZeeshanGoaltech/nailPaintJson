@@ -136,7 +136,7 @@
         "colorName": "Orange Pulse",
         "category": "Neon",
         "nailColor": 4294940672,
-        "imageUrl": "categories_json/neon/img3.png",
+        "imageUrl": "categories_json/neon/img3.png?v=20261223",
         "isPremium": false,
         "order": 3
     },
@@ -183,7 +183,7 @@
         "colorName": "Electric Blue",
         "category": "Neon",
         "nailColor": 4280193279,
-        "imageUrl": "categories_json/neon/img4.png",
+        "imageUrl": "categories_json/neon/img4.png?v=20261223",
         "isPremium": false,
         "order": 4
     },
